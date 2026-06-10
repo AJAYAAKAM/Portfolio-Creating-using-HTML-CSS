@@ -1,0 +1,246 @@
+html {
+    margin: 0px;
+    font-family: sans-serif;
+    font-size: 30px;
+}
+
+/* Header*/
+
+#body-header {
+    height: 65vh;
+    opacity: 0.9;
+    background-image: url("https://wallpapers.com/images/hd/coding-2560-x-1440-picture-slat8ce4xh12jrvh.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 1.2rem;
+}
+
+/*Horizontal Lists*/
+
+.horizontal-list {
+    padding-top: 0px;
+    margin: 0px;
+
+}
+
+.horizontal-list li {
+    display: inline;
+    margin: 0px 8px 8px 0px;
+}
+
+.horizontal-list li a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-menu li a {
+    transition: color 0.5s, border-bottom 4s;
+}
+
+.nav-menu li a:hover {
+    color: lightgray;
+    border-bottom: 2px solid white;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/*Name and Social Icons */
+#name-social-container {
+    margin-top: 20vh;
+}
+
+#my-name {
+    font-size: 3rem;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+/* social icon sizing */
+.social-icons li a i {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 50%;
+
+}
+
+.socilal-icons li a i:hover {
+    box-shadow: 0px 0px 6px 4px;
+}
+
+/* section classes*/
+section {
+    display: flex;
+    flex-direction: column;
+    /* border:2px solid black;
+    height:2500px; */
+    align-items: center;
+
+}
+
+section:nth-child(2n) {
+    background-color: #9e9b9b29;
+
+}
+
+section:nth-child(2n+1) {
+    background-color: white;
+
+
+
+}
+
+.section-heading {
+    width: auto;
+    padding: 20px 10px 10px;
+    font-weight: 400;
+    /* text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center; */
+}
+
+.section-heading span {
+    font-size: 40px;
+    color: #2857a4;
+    padding: 10px;
+    /* margin: left 0.5em; */
+
+
+}
+
+/* about section*/
+#about {
+    height: auto;
+    width: 100%;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+#my-image {
+    margin: 0 auto;
+    margin-top: 20vh;
+    width: 180px;
+}
+
+#my-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin: 0 auto;
+    box-shadow: 1px 1px 10px 2px lightgray
+}
+
+#about-para {
+    padding: 10px;
+    width: 70%;
+    text-align: justify;
+    color: gray;
+    line-height: 30px;
+    font-size: 1.1rem;
+    margin: auto;
+    line-gap-override: 2px;
+}
+
+/* skills section*/
+.skills-display {
+    width: 75%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+}
+
+.skill-progress {
+    width: 10rem;
+    height: 2.2rem;
+    background-color: lightgray;
+    border-radius: 10rem;
+    box-shadow: 1px 1px 2px 1px #b9b9b9b9 insert;
+    margin: 25px;
+    /* overflow:hidden; */
+
+}
+
+.skill-progress>div {
+    box-shadow: 20px 0px 0px 20px;
+    box-shadow: 1px 1px 5px 2px #989882;
+
+}
+
+.skill-name span {
+    color: white;
+    font-size: 1rem;
+    margin-left: 10px;
+    vertical-align: center;
+}
+
+/* work experience section*/
+/* TimeLine*/
+.timeline {
+    border: 2px solid black;
+    width: 75%;
+    position: relative;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    box-sizing:border-box;
+}
+
+.timeline-box {
+    border: 2px solid black;
+    height: 100px;
+    width: 40%;
+    position: relative;
+    margin: 10px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* common text align classes*/
+.text-right {
+    text-align: right;
+
+
+}
+
+.text-center {
+    text-align: center;
+
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+/* setting background-color*/
+.mb-blue {
+    background-color: #2857a4;
+}
+
+/* percentage classes*/
+.fifty-percent {
+    height: inherit;
+    width: 50%;
+
+}
